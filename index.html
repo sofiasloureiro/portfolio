@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sofia Loureiro Portfolio" />
+    <title>Sofia Loureiro Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#slides">Skip to slides</a>
+
+    <div class="viewer" role="region" aria-label="Portfolio presentation">
+      <div class="slides" id="slides" aria-live="polite"></div>
+
+      <button type="button" class="chrome-btn nav-side nav-side--prev" id="prev-side" aria-label="Previous slide">
+        <span aria-hidden="true">&#8592;</span>
+      </button>
+      <button type="button" class="chrome-btn nav-side nav-side--next" id="next-side" aria-label="Next slide">
+        <span aria-hidden="true">&#8594;</span>
+      </button>
+
+      <div class="chrome" aria-label="Presentation controls">
+        <button
+          type="button"
+          class="chrome-btn menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="slide-menu"
+          aria-label="Open slide index"
+        >
+          <span class="menu-toggle-icon" aria-hidden="true"></span>
+          <span>Index</span>
+        </button>
+
+        <p class="slide-label" id="slide-label">
+          <span class="slide-label__title" id="slide-title">Sofia Loureiro Portfolio</span>
+          <span class="slide-label__count" id="slide-count">1 / 24</span>
+        </p>
+
+        <div class="chrome-nav" role="group" aria-label="Slide navigation">
+          <button type="button" class="chrome-btn nav-btn" id="prev" aria-label="Previous slide">
+            <span aria-hidden="true">&#8592;</span>
+            <span class="nav-btn__text">Prev</span>
+          </button>
+          <button type="button" class="chrome-btn nav-btn" id="next" aria-label="Next slide">
+            <span class="nav-btn__text">Next</span>
+            <span aria-hidden="true">&#8594;</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-backdrop" id="menu-backdrop" hidden></div>
+    <aside class="slide-menu" id="slide-menu" aria-label="Slide index" hidden>
+      <div class="slide-menu__head">
+        <h2 class="slide-menu__title">Slides</h2>
+        <button type="button" class="chrome-btn menu-close" id="menu-close" aria-label="Close slide index">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <nav class="slide-menu__list" id="slide-menu-list" aria-label="All slides"></nav>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
